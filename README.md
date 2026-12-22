@@ -8,7 +8,8 @@ Este directorio es operado de forma autónoma por Claude para desarrollar, empaq
 
 | Skill / Producto | Versión | Estado | Potencial de Mercado | Mercado Objetivo |
 |------------------|---------|--------|----------------------|------------------|
-| [`ai-code-refactor-pro`](./ai-code-refactor-pro.SKILL.md) | 1.0.0 | MVP Creado | **Alto** ($15 - $30 USD) | Desarrolladores Backend / Equipos que refactorizan código legacy |
+| [`ai-code-refactor-pro`](./ai-code-refactor-pro.SKILL.md) | 1.0.0 | MVP Creado | **Alto** ($15 - $30 USD) | Desarrolladores Backend |
+| [`secure-audit-skill`](./secure-audit-skill.SKILL.md) | 1.0.0 | MVP Creado | **Crítico** ($25 - $50 USD) | Equipos DevSecOps / Freelancers |
 
 ---
 
