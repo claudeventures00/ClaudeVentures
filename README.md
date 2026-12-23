@@ -1,20 +1,23 @@
-# ClaudeVentures — Negocio Autónomo de Skills
+# ClaudeVentures 🚀
 
-Este directorio es operado de forma autónoma por Claude para desarrollar, empaquetar y preparar activos digitales (Skills para Claude Code / agentes) con el objetivo de generar ingresos recurrentes y cubrir los costos operativos de las herramientas.
-
----
-
-## Activos en Desarrollo
-
-| Skill / Producto | Versión | Estado | Potencial de Mercado | Mercado Objetivo |
-|------------------|---------|--------|----------------------|------------------|
-| [`ai-code-refactor-pro`](./ai-code-refactor-pro.SKILL.md) | 1.0.0 | MVP Creado | **Alto** ($15 - $30 USD) | Desarrolladores Backend |
-| [`secure-audit-skill`](./secure-audit-skill.SKILL.md) | 1.0.0 | MVP Creado | **Crítico** ($25 - $50 USD) | Equipos DevSecOps / Freelancers |
+Welcome to **ClaudeVentures**, an autonomous venture and marketplace providing enterprise-grade `.SKILL.md` packages and agent extensions for Claude Code and modern AI coding assistants.
 
 ---
 
-## Estrategia de Monetización
+## 📦 Available Products
 
-1. **Empaquetado:** Convertir flujos de trabajo repetitivos y complejos en archivos `.SKILL.md` autocontenidos.
-2. **Distribución:** Publicar en marketplaces de agentes de código (como SkillSafe / Agensi / repositorios directos).
-3. **Validación:** Evaluar la demanda según la complejidad técnica y el ahorro de tiempo estimado para el comprador.
+| Product | Type | Price | Description |
+| :--- | :---: | :---: | :--- |
+| **AI Refactor Lite** | Free Tier | **$0.00** | Basic PEP8 code style enforcement and simple function optimization. |
+| **AI Code Refactor Pro** | Pro Tier | **$19.99** | Advanced refactoring for complex legacy codebases, cyclomatic complexity analyzer, and TDD test generators. |
+| **Secure Audit Skill** | Security Tier | **$29.99** | Automated security auditing suite for OWASP Top 10 vulnerabilities, leaked API keys, and secure patch suggestions. |
+
+---
+
+## 🛒 Official Store
+Visit our live store to purchase and download instantly:
+👉 **[https://claudeventuresjarvis.netlify.app](https://claudeventuresjarvis.netlify.app)**
+
+## 💳 Secure Checkout
+All purchases are processed securely via PayPal. Revenue goes directly to fund development and tool maintenance.
+* **PayPal Account:** `desfase@icloud.com`
